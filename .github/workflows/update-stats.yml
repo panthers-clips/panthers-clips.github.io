@@ -1,0 +1,98 @@
+name: Update Panthers Clips & Deploy
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - ".github/workflows/**"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install google-api-python-client google-auth google-genai cryptography
+
+      - name: Run build_data.py
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          SITE_ACCESS_CODE: ${{ secrets.SITE_ACCESS_CODE }}
+        run: python build_data.py
+
+      # Public clips page (no SITE_ACCESS_CODE secret): publish only what this page shows,
+      # so player stat lines and coach's notes are not downloadable.
+      - name: Trim data.json for the clips page
+        run: |
+          python - <<'PY'
+          import json
+          d = json.load(open("data.json"))
+          if d.get("encrypted"):
+              print("data.json is password-protected - leaving it as is")
+          else:
+              games = [{k: g.get(k) for k in ("game", "opponent", "result")} for g in d.get("games", [])]
+              blocks = {n: {k: (b or {}).get(k, 0) for k in ("w", "l", "t")} for n, b in (d.get("teamBlocks") or {}).items()}
+              slim = {"meta": d.get("meta", {}), "games": games, "teamBlocks": blocks,
+                      "goalsFor": d.get("goalsFor", []), "goalsAgainst": d.get("goalsAgainst", []),
+                      "skaterGames": [], "goalieGames": []}
+              json.dump(slim, open("data.json", "w"), indent=2)
+              print(f"Trimmed data.json: {len(games)} games, {len(slim['goalsFor'])} goals for, {len(slim['goalsAgainst'])} against")
+          PY
+
+      - name: Commit updated data.json if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update data.json from Google Sheets [skip ci]"
+            git pull --rebase origin main
+            git push
+          fi
+
+      - name: Collect site files
+        run: |
+          mkdir -p _site
+          cp index.html app.js styles.css data.json _site/
+          if [ -d images ]; then cp -r images _site/images; fi
+          echo "Files going to Pages:"
+          find _site -type f | sort
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

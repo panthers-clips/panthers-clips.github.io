@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Panthers Goal Clips</title>
+  <meta name="theme-color" content="#0f1a3d" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Panthers Clips" />
+  <link rel="apple-touch-icon" href="./images/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="./images/icon-192.png" />
+  <link rel="manifest" href="./images/manifest.webmanifest" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-lockup">
+        <img class="team-logo" src="./images/vaughan_panthers.png" alt="Panthers Logo" />
+        <div class="brand-text">
+          <h1 id="page-title">Panthers Goal Clips</h1>
+          <p id="page-subtitle" class="subtitle">U11A (2016)</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <main class="container">
+    <section id="summary-cards" class="cards-grid" aria-label="Team Summary KPIs">
+      <div class="card sk-card"><div class="sk-line sm"></div><div class="sk-line lg"></div></div>
+      <div class="card sk-card"><div class="sk-line sm"></div><div class="sk-line lg"></div></div>
+    </section>
+
+<div class="scope-bar" role="group" aria-label="Game Type Toggles">
+      <div class="scope-toggle-item">
+        <span class="scope-toggle-label">Regular</span>
+        <button
+          type="button"
+          class="scope-switch is-on"
+          data-scope="regular"
+          role="switch"
+          aria-checked="true"
+          aria-label="Regular"
+        >
+          <span class="scope-switch-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="scope-toggle-item">
+        <span class="scope-toggle-label">Playoffs</span>
+        <button
+          type="button"
+          class="scope-switch"
+          data-scope="playoffs"
+          role="switch"
+          aria-checked="false"
+          aria-label="Playoffs"
+        >
+          <span class="scope-switch-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="scope-toggle-item">
+        <span class="scope-toggle-label">Tourneys</span>
+        <button
+          type="button"
+          class="scope-switch"
+          data-scope="tourneys"
+          role="switch"
+          aria-checked="false"
+          aria-label="Tourneys"
+        >
+          <span class="scope-switch-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+
+    </div>
+
+    <div id="view-title" class="view-title" aria-live="polite">Scoring</div>
+
+
+
+    <div id="status-banner" class="status-banner hidden" role="alert"></div>
+
+    <div class="table-wrap">
+      <table>
+        <thead id="table-head"></thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+
+  <script src="./app.js"></script>
+</body>
+</html>
