@@ -1,0 +1,1473 @@
+{
+  "meta": {
+    "team": "Panthers",
+    "subtitle": "U11A (2016)"
+  },
+  "games": [
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "result": "2 - 5"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "result": "2 - 5"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "result": "2 - 9"
+    },
+    {
+      "game": "G4",
+      "opponent": "EAGLES",
+      "result": "1 - 2"
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "result": "2 - 3"
+    },
+    {
+      "game": "G6",
+      "opponent": "TITANS",
+      "result": "2 - 6"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "result": "0 - 6"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "result": "4 - 4"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "result": "1 - 10"
+    },
+    {
+      "game": "G10",
+      "opponent": "SHARKS",
+      "result": "3 - 1"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "result": "9 - 6"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "result": "3 - 6"
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "result": "7 - 4"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "result": "3 - 6"
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "result": "4 - 1"
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "result": "3 - 2"
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "result": "4 - 2"
+    },
+    {
+      "game": "T1-G1",
+      "opponent": "DEVILS",
+      "result": "5 - 1"
+    },
+    {
+      "game": "T1-G2",
+      "opponent": "ATTACK",
+      "result": "2 - 7"
+    },
+    {
+      "game": "T1-G3",
+      "opponent": "NT",
+      "result": "1 - 6"
+    }
+  ],
+  "teamBlocks": {
+    "regular": {
+      "w": 6,
+      "l": 10,
+      "t": 1
+    },
+    "tourney1": {
+      "w": 1,
+      "l": 2,
+      "t": 0
+    },
+    "tourney2": {
+      "w": 0,
+      "l": 0,
+      "t": 0
+    },
+    "playoffs": {
+      "w": 0,
+      "l": 0,
+      "t": 0
+    }
+  },
+  "goalsFor": [
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "87",
+      "assist1": "13",
+      "assist2": ""
+    },
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "16",
+      "assist2": ""
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "16",
+      "assist1": "87",
+      "assist2": "99"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Power-Play",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "64",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "99",
+      "assist1": "87",
+      "assist2": ""
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "goalType": "Power-Play",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "87",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "16",
+      "assist1": "64",
+      "assist2": "87"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Short-Handed",
+      "forward1": "",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "87",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": "34"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64",
+      "goal": "94",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": ""
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "24",
+      "assist2": ""
+    },
+    {
+      "game": "G10",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "11",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G10",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "99",
+      "assist1": "13",
+      "assist2": "87"
+    },
+    {
+      "game": "G10",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": "24"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "29",
+      "assist2": "64"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "34",
+      "assist2": ""
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "16",
+      "assist1": "8",
+      "assist2": ""
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "34",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": "29"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "29",
+      "assist2": "8"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": "8"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Power-Play",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "16",
+      "assist1": "34",
+      "assist2": "8"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": ""
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Power-Play",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "87",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "98",
+      "assist1": "94",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "96",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "29",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "94",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "8",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "34",
+      "goal": "99",
+      "assist1": "87",
+      "assist2": ""
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": "24"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "87",
+      "forward2": "96",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "87",
+      "assist2": ""
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Short-Handed",
+      "forward1": "",
+      "forward2": "26",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "96",
+      "assist1": "16",
+      "assist2": ""
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "PEN",
+      "forward1": "",
+      "forward2": "",
+      "forward3": "",
+      "defence1": "",
+      "defence2": "",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "87",
+      "forward2": "94",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "99",
+      "assist1": "87",
+      "assist2": ""
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "87",
+      "forward2": "94",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "99",
+      "assist2": ""
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "13",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "87",
+      "assist1": "16",
+      "assist2": "94"
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "goalType": "Power-Play",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "goalType": "Short-Handed",
+      "forward1": "",
+      "forward2": "29",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "goalType": "Short-Handed",
+      "forward1": "",
+      "forward2": "11",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "99",
+      "assist1": "13",
+      "assist2": ""
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "16",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "24",
+      "goal": "99",
+      "assist1": "",
+      "assist2": ""
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "8",
+      "defence2": "13",
+      "goal": "87",
+      "assist1": "13",
+      "assist2": ""
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "13",
+      "defence2": "24",
+      "goal": "87",
+      "assist1": "",
+      "assist2": ""
+    }
+  ],
+  "goalsAgainst": [
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "10",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "94",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "10",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "24"
+    },
+    {
+      "game": "G1",
+      "opponent": "TITANS",
+      "goalType": "Shorthanded",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "24"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "96",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G2",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "94",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "10",
+      "forward3": "11",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G3",
+      "opponent": "DEVILS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "98",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G5",
+      "opponent": "RANGERS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "96",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "64"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "13"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Shorthanded",
+      "forward1": "10",
+      "forward2": "64",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "16",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Shorthanded",
+      "forward1": "11",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G7",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "87",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "13"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "96",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "13"
+    },
+    {
+      "game": "G8",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "87",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "10",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "",
+      "forward2": "29",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Shorthanded",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "87",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "29",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "13"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G9",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G10",
+      "opponent": "SHARKS",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "",
+      "forward3": "11",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G11",
+      "opponent": "LIGHTNING",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "34"
+    },
+    {
+      "game": "G12",
+      "opponent": "EAGLES",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "98",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "16",
+      "forward3": "96",
+      "defence1": "8",
+      "defence2": "13"
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "34"
+    },
+    {
+      "game": "G13",
+      "opponent": "ATTACK",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "10",
+      "forward3": "16",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "29",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "87",
+      "forward3": "99",
+      "defence1": "8",
+      "defence2": "24"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "13",
+      "defence2": "64"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "16",
+      "defence1": "24",
+      "defence2": "34"
+    },
+    {
+      "game": "G14",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "11",
+      "forward2": "94",
+      "forward3": "98",
+      "defence1": "8",
+      "defence2": "64"
+    },
+    {
+      "game": "G15",
+      "opponent": "ATTACK",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "29",
+      "forward3": "96",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G16",
+      "opponent": "TITANS",
+      "goalType": "Even",
+      "forward1": "16",
+      "forward2": "87",
+      "forward3": "94",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Even",
+      "forward1": "10",
+      "forward2": "11",
+      "forward3": "99",
+      "defence1": "24",
+      "defence2": "64"
+    },
+    {
+      "game": "G17",
+      "opponent": "LIGHTNING",
+      "goalType": "Power Play",
+      "forward1": "",
+      "forward2": "16",
+      "forward3": "29",
+      "defence1": "24",
+      "defence2": "64"
+    }
+  ],
+  "skaterGames": [],
+  "goalieGames": []
+}
